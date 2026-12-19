@@ -24,7 +24,7 @@ o credenziali a servizi esterni.
 
 ## Utilizzo dell’eseguibile Windows
 
-Dalla cartella della distribuzione (dist) avviare:
+Dalla cartella della distribuzione (dist/Rubrica) avviare:
 
 ```text
 Rubrica.exe
