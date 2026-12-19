@@ -24,7 +24,7 @@ o credenziali a servizi esterni.
 
 ## Utilizzo dell’eseguibile Windows
 
-Estrarre tutta la cartella della distribuzione e avviare:
+Dalla cartella della distribuzione (dist) avviare:
 
 ```text
 Rubrica.exe
@@ -43,12 +43,6 @@ dell’eseguibile.
 - Python 3.11 o 3.12.
 - PySide6 6.8.3.
 
-Gli strumenti per test e packaging sono:
-
-- pytest 8.3.5;
-- pytest-qt 4.4.0;
-- PyInstaller 6.12.0.
-
 L’ambiente di riferimento è Windows con Python 3.12.10.
 L’esecuzione e la distribuzione su macOS/Linux richiedono verifiche dedicate.
 
@@ -57,79 +51,6 @@ L’esecuzione e la distribuzione su macOS/Linux richiedono verifiche dedicate.
 Aprire il terminale nella cartella principale `Rubrica`,
 quella che contiene `main.py`.
 
-### Installare Python 3.12
-
-Se è disponibile Python Install Manager:
-
-```powershell
-py install 3.12
-py -3.12 --version
-```
-
-In alternativa, utilizzare un installer ufficiale autorizzato
-o il catalogo software aziendale.
-
-### Creare l’ambiente virtuale
-
-```powershell
-py -3.12 -m venv .venv312
-```
-
-### Installare le dipendenze
-
-Per utilizzare l’applicazione:
-
-```powershell
-.\.venv312\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-Per includere test e packaging:
-
-```powershell
-.\.venv312\Scripts\python.exe -m pip install -r requirements-dev.txt
-```
-
-L’installazione iniziale richiede Internet per scaricare le dipendenze.
-L’applicazione funziona poi offline.
-
-L’ambiente virtuale deve essere ricreato sul computer destinatario,
-non copiato da un altro computer.
-
-## Avvio da sorgenti
-
-```powershell
-.\.venv312\Scripts\python.exe main.py
-```
-
-Non è necessario attivare l’ambiente.
-
-Attivazione facoltativa in PowerShell:
-
-```powershell
-.\.venv312\Scripts\Activate.ps1
-python main.py
-```
-
-Nel Prompt dei comandi:
-
-```bat
-.venv312\Scripts\activate.bat
-python main.py
-```
-
-Per disattivare:
-
-```text
-deactivate
-```
-
-Su macOS/Linux, con Python 3.12 disponibile:
-
-```bash
-python3.12 -m venv .venv312
-.venv312/bin/python -m pip install -r requirements-dev.txt
-.venv312/bin/python main.py
-```
 
 ## Registrazione e login
 
