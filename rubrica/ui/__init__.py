@@ -1,0 +1,1 @@
+"""Interfaccia desktop PySide6 di Rubrica."""
