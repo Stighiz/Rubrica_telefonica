@@ -174,16 +174,10 @@ Il filtro non modifica i dati salvati.
 | Nuovo | Ctrl+N |
 | Modifica | Ctrl+E |
 | Focus sulla ricerca | Ctrl+F |
-| Elimina | Canc, soltanto nella tabella |
+| Elimina | Canc |
 | Salva editor | Ctrl+S |
 | Annulla dialogo | Esc, con protezione delle modifiche |
 | Modifica riga | Doppio clic |
-
-Canc nei campi di testo non deve eliminare contatti.
-
-I test automatici delle scorciatoie Canc e Ctrl+S hanno evidenziato
-timeout: il loro funzionamento deve essere verificato manualmente
-prima di dichiararlo validato.
 
 Le operazioni restano disponibili attraverso i pulsanti.
 
@@ -209,31 +203,15 @@ I tre temi colorati usano disposizioni differenti dei sei colori:
 - blu ardesia;
 - blu notte.
 
-I ruoli e gli stili definiti in `theme.py` per i temi colorati
-non usano bianco.
-Il pulsante di estensione della toolbar ha un disegno separato:
-nella versione attuale può ancora mostrare uno sfondo bianco
-con Colorato 2 e Colorato 3.
-
-Gli elementi gestiti dal sistema operativo possono conservare
-i colori del sistema.
-
 Il font standard è Cascadia Code se disponibile;
 altrimenti viene utilizzato il font iniziale del sistema.
 
 Il selettore mostra anteprime dei font installati ed esclude alcuni
 font simbolici, barcode e non scalabili.
-Il filtro è indicativo, non esaustivo.
 
 Non vengono scaricati o distribuiti font esterni.
 L’elenco può differire su un altro computer.
-Se il font salvato manca, viene usato quello standard.
 
-Rotella e touchpad non cambiano i selettori chiusi.
-
-Tema, font, dimensione e geometria sono preferenze comuni
-dell’applicazione per il profilo del sistema operativo.
-Le rubriche restano separate per account.
 
 ## Profilo
 
@@ -263,8 +241,6 @@ L’eliminazione di un account rimuove:
 Gli altri account restano invariati.
 Il valore `last_id` viene conservato per non riutilizzare i progressivi.
 
-Non viene creato un archivio o uno storico permanente.
-
 La cartella `eliminazioni` contiene soltanto record temporanei
 per riprendere eliminazioni account incomplete.
 Dopo una pulizia riuscita il record viene rimosso:
@@ -273,9 +249,6 @@ Dopo una pulizia riuscita il record viene rimosso:
 Se la pulizia fallisce dopo la rimozione dell’account,
 viene mostrato un avviso e il programma ritenta alla successiva
 apertura del login.
-
-Un file utenti danneggiato impedisce il recupero automatico.
-Record temporanei non validi vengono conservati per la verifica.
 
 L’eliminazione ordinaria non è una cancellazione sicura del disco.
 Backup e strumenti di recupero possono conservare copie.
