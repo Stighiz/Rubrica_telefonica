@@ -46,11 +46,6 @@ dell’eseguibile.
 L’ambiente di riferimento è Windows con Python 3.12.10.
 L’esecuzione e la distribuzione su macOS/Linux richiedono verifiche dedicate.
 
-## Installazione su Windows
-
-Aprire il terminale nella cartella principale `Rubrica`,
-quella che contiene `main.py`.
-
 
 ## Registrazione e login
 
