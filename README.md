@@ -44,7 +44,6 @@ dell’eseguibile.
 - PySide6 6.8.3.
 
 L’ambiente di riferimento è Windows con Python 3.12.10.
-L’esecuzione e la distribuzione su macOS/Linux richiedono verifiche dedicate.
 
 
 ## Registrazione e login
@@ -259,11 +258,7 @@ Le copie di backup non vengono eliminate.
 | Sistema | Directory principale |
 |---|---|
 | Windows | `%LOCALAPPDATA%\Rubrica` |
-| macOS | `~/Library/Application Support/Rubrica` |
-| Linux | `$XDG_DATA_HOME/Rubrica` oppure `~/.local/share/Rubrica` |
 
-Su Linux il percorso alternativo viene usato se `XDG_DATA_HOME`
-non è un percorso assoluto.
 
 Organizzazione indicativa, con nomi fittizi:
 
